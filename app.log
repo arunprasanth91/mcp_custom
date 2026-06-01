@@ -1,0 +1,11 @@
+Jun 1 18:20:01 server-01 CRON[29482]: (www-data) CMD (php /var/www/html/artisan schedule:run >> /dev/null 2>&1)
+Jun 1 18:20:01 server-01 CRON[29483]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Jun 1 18:20:12 server-01 kernel: [348291.12093] TCP: eth0: Peer 192.168.1.15 unexpectedly closed connection
+Jun 1 18:21:05 server-01 systemd[1]: Started Session 4831 of user ubuntu.
+Jun 1 18:21:10 server-01 sshd[29512]: Accepted password for ubuntu from 10.0.0.22 port 54321 ssh2
+Jun 1 18:22:00 server-01 dhclient[1105]: DHCPREQUEST for 192.168.1.50 on eth0 to 192.168.1.1 port 67
+Jun 1 18:22:00 server-01 dhclient[1105]: DHCPACK from 192.168.1.1
+Jun 1 18:22:34 server-01 ntpd[980]: synchronized to 128.138.140.44, stratum 2
+192.168.1.5 - - [01/Jun/2026:18:25:22 +0530] "GET /api/v1/status HTTP/1.1" 200 482 "-" "Mozilla/5.0 (Linux x86_64)"
+10.0.0.44 - - [01/Jun/2026:18:26:10 +0530] "POST /login HTTP/1.1" 401 178 "https://example.com" "Mozilla/5.0 (Windows NT 10.0)"
+192.168.1.15 - - [01/Jun/2026:18:27:05 +0530] "GET /assets/logo.png HTTP/1.1" 304 0 "https://example.com" "curl/7.81.0"

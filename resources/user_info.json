@@ -1,0 +1,15 @@
+{
+  "name": "Arun Prasanth",
+  "age" : "35",
+  "gender" : "Male",
+  "occupation" : "IT",
+  "address" : [
+    {
+      "city": "chennai",
+      "state": "tamilnadu",
+      "country": "india",
+      "pincode": "600088"
+    }
+    ],
+  "ctc" : 2500000
+}
